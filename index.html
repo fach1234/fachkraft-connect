@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fachkraft Connect – internationale Fachkräftevermittlung für deutsche Unternehmen.">
-  <meta property="og:title" content="Fachkraft Connect | Internationale Fachkräfte">
+  <meta name="description" content="Lotse Personal – internationale Fachkräftevermittlung für deutsche Unternehmen.">
+  <meta property="og:title" content="Lotse Personal | Internationale Fachkräfte">
   <meta property="og:description" content="Internationale Fachkräftevermittlung für deutsche Unternehmen.">
   <meta property="og:type" content="website">
-  <title>Fachkraft Connect | Internationale Fachkräfte</title>
+  <title>Lotse Personal | Internationale Fachkräfte</title>
 
   <style>
     :root{
@@ -24,13 +24,7 @@
 
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:96px}
-    body{
-      margin:0;
-      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-      color:var(--text);
-      line-height:1.6;
-      background:#fff;
-    }
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);line-height:1.6;background:#fff}
     img{max-width:100%;display:block}
     a{color:inherit}
     h1,h2,h3{line-height:1.2}
@@ -40,106 +34,48 @@
     h1 span{color:var(--teal)}
 
     .container{width:min(1140px,calc(100% - 40px));margin-inline:auto}
-
-    .skip-link{
-      position:absolute;left:-999px;top:0;
-      background:var(--navy);color:#fff;padding:10px 16px;z-index:100;
-    }
+    .skip-link{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}
     .skip-link:focus{left:10px;top:10px}
     :focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 
-    .eyebrow{
-      font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
-      color:var(--teal);font-weight:700;margin-bottom:12px;
-    }
+    .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:12px}
 
-    /* Buttons */
-    .btn{
-      display:inline-block;
-      background:var(--teal);color:#fff;border:2px solid var(--teal);
-      padding:14px 24px;border-radius:999px;
-      text-decoration:none;font-weight:600;cursor:pointer;font-size:1rem;
-      transition:background .2s,border-color .2s,transform .2s;
-    }
+    .btn{display:inline-block;background:var(--teal);color:#fff;border:2px solid var(--teal);padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:600;cursor:pointer;font-size:1rem;transition:background .2s,border-color .2s,transform .2s}
     .btn:hover{background:var(--teal-dark);border-color:var(--teal-dark);transform:translateY(-1px)}
     .btn.small{padding:10px 18px;font-size:.95rem}
     .btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
     .btn.ghost:hover{background:var(--navy);border-color:var(--navy);color:#fff}
 
-    /* Header */
-    header{
-      position:sticky;top:0;z-index:50;
-      background:rgba(255,255,255,.96);
-      backdrop-filter:blur(8px);
-      border-bottom:1px solid var(--border);
-    }
-    .nav{
-      display:flex;align-items:center;justify-content:space-between;
-      gap:20px;min-height:72px;
-    }
-    .logo{
-      font-size:1.05rem;letter-spacing:.08em;color:var(--navy);
-      text-decoration:none;white-space:nowrap;
-    }
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+    .logo{font-size:1.05rem;letter-spacing:.08em;color:var(--navy);text-decoration:none;white-space:nowrap}
     .logo b{color:var(--teal)}
     .site-nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0}
     .site-nav a{text-decoration:none;font-weight:500}
     .site-nav a:hover{color:var(--teal)}
 
-    .nav-toggle{
-      display:none;
-      width:44px;height:44px;padding:0;
-      background:#fff;border:1px solid var(--border);border-radius:10px;
-      cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;
-    }
-    .nav-toggle span{
-      display:block;width:20px;height:2px;background:var(--navy);
-      border-radius:2px;transition:transform .2s,opacity .2s;
-    }
+    .nav-toggle{display:none;width:44px;height:44px;padding:0;background:#fff;border:1px solid var(--border);border-radius:10px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+    .nav-toggle span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px;transition:transform .2s,opacity .2s}
     .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
     .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
     .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-    /* Hero */
-    .hero{
-      padding:80px 0 70px;
-      background:linear-gradient(135deg,#f4f8fa 0%,#e6f4f4 100%);
-    }
-    .hero-grid{
-      display:grid;grid-template-columns:1.1fr .9fr;
-      gap:50px;align-items:center;
-    }
+    .hero{padding:80px 0 70px;background:linear-gradient(135deg,#f4f8fa 0%,#e6f4f4 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
     .lead{font-size:1.15rem;color:var(--muted);max-width:60ch;margin:0}
     .actions{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0}
-    .trust{
-      list-style:none;margin:0;padding:0;
-      display:flex;flex-wrap:wrap;gap:10px 22px;
-      color:var(--muted);font-size:.95rem;
-    }
+    .trust{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted);font-size:.95rem}
     .trust li::before{content:"✓ ";color:var(--teal);font-weight:700}
 
-    .hero-card{
-      position:relative;border-radius:var(--radius);overflow:hidden;
-      box-shadow:0 20px 50px rgba(15,42,68,.15);
-    }
+    .hero-card{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(15,42,68,.15)}
     .hero-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-    .badge{
-      position:absolute;left:20px;bottom:20px;
-      background:#fff;color:var(--navy);
-      padding:14px 18px;border-radius:12px;
-      box-shadow:0 8px 24px rgba(0,0,0,.12);font-size:.95rem;
-    }
+    .badge{position:absolute;left:20px;bottom:20px;background:#fff;color:var(--navy);padding:14px 18px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);font-size:.95rem}
 
-    /* Step strip */
     .strip{background:var(--navy);color:#fff;padding:26px 0}
-    .strip ol{
-      list-style:none;margin:0;padding:0;
-      display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
-    }
+    .strip ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
     .strip li{display:flex;gap:12px;align-items:center;font-weight:500}
     .strip b{color:var(--teal-light);font-size:1.2rem}
 
-    /* Sections */
     .section{padding:90px 0}
     .light{background:var(--light)}
     .dark{background:var(--navy);color:#fff}
@@ -148,104 +84,48 @@
     .head{max-width:680px;margin-bottom:50px}
     .head p{color:var(--muted);font-size:1.1rem;margin:0}
 
-    /* Services */
-    .cards{
-      display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-      gap:24px;list-style:none;margin:0;padding:0;
-    }
-    .card{
-      background:#fff;border:1px solid var(--border);border-radius:var(--radius);
-      padding:28px;transition:box-shadow .2s,transform .2s;
-    }
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;list-style:none;margin:0;padding:0}
+    .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:box-shadow .2s,transform .2s}
     .card:hover{box-shadow:0 12px 30px rgba(15,42,68,.1);transform:translateY(-3px)}
-    .num{
-      display:inline-grid;place-items:center;
-      width:44px;height:44px;border-radius:12px;
-      background:#e6f4f4;color:var(--teal);font-weight:700;
-      margin-bottom:16px;
-    }
+    .num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#e6f4f4;color:var(--teal);font-weight:700;margin-bottom:16px}
     .card p,.industry p,.step p{margin:0;color:var(--muted)}
 
-    /* Industries */
-    .industries{
-      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-      gap:20px;list-style:none;margin:0;padding:0;
-    }
-    .industry{
-      background:#fff;border-radius:var(--radius);
-      padding:26px;border-left:4px solid var(--teal);
-    }
+    .industries{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;list-style:none;margin:0;padding:0}
+    .industry{background:#fff;border-radius:var(--radius);padding:26px;border-left:4px solid var(--teal)}
     .icon{font-size:2rem;display:block;margin-bottom:8px}
 
-    /* Process */
-    .steps{
-      display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-      gap:24px;list-style:none;margin:0;padding:0;
-    }
-    .step-no{
-      display:inline-grid;place-items:center;
-      width:40px;height:40px;border-radius:50%;
-      background:var(--navy);color:#fff;font-weight:700;margin-bottom:14px;
-    }
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;list-style:none;margin:0;padding:0}
+    .step-no{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;margin-bottom:14px}
 
-    /* Why us */
-    .split{
-      display:grid;grid-template-columns:1fr 1fr;
-      gap:60px;align-items:center;
-    }
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
     .split .lead{color:#c9d6e2}
     .benefits{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-    .benefits li{
-      background:rgba(255,255,255,.07);
-      border:1px solid rgba(255,255,255,.12);
-      padding:16px 20px;border-radius:12px;
-    }
+    .benefits li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:16px 20px;border-radius:12px}
     .benefits li::before{content:"✓ ";color:var(--teal-light);font-weight:700}
 
-    /* Contact */
-    .contact-grid{
-      display:grid;grid-template-columns:1fr 1.2fr;
-      gap:60px;align-items:start;
-    }
+    .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
     .contact-grid > div > p{color:var(--muted)}
     .contact-links{display:grid;gap:12px;margin-top:24px}
-    .contact-links a{
-      display:block;padding:14px 18px;
-      border:1px solid #d6e1e8;border-radius:12px;
-      text-decoration:none;font-weight:500;
-    }
+    .contact-links a{display:block;padding:14px 18px;border:1px solid #d6e1e8;border-radius:12px;text-decoration:none;font-weight:500}
     .contact-links a:hover{border-color:var(--teal);color:var(--teal)}
     .contact-box{background:var(--light);padding:36px;border-radius:var(--radius)}
     .contact-box > p{color:var(--muted)}
 
-    /* Form */
     .form{display:grid;gap:16px;margin-top:20px}
     .form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
     .form label{display:block;font-weight:600;font-size:.92rem;color:var(--navy);margin-bottom:6px}
-    .form input,.form select,.form textarea{
-      width:100%;font:inherit;color:var(--text);
-      padding:12px 14px;border:1px solid #c9d6df;border-radius:10px;background:#fff;
-    }
+    .form input,.form select,.form textarea{width:100%;font:inherit;color:var(--text);padding:12px 14px;border:1px solid #c9d6df;border-radius:10px;background:#fff}
     .form textarea{min-height:120px;resize:vertical}
-    .form input:focus,.form select:focus,.form textarea:focus{
-      outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,139,141,.2);
-    }
+    .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,139,141,.2)}
     .check{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--muted)}
     .check input{width:auto;margin-top:5px}
     .check a{color:var(--teal-dark)}
     .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
     .form .btn{justify-self:start;cursor:pointer}
-    .status{
-      padding:14px 18px;border-radius:10px;
-      background:#e6f4f4;color:var(--teal-dark);margin:0 0 20px;
-    }
+    .status{padding:14px 18px;border-radius:10px;background:#e6f4f4;color:var(--teal-dark);margin:0 0 20px}
 
-    /* Footer */
     footer{background:#0a1d2e;color:#b8c7d4;padding:40px 0;font-size:.95rem}
-    .footer{
-      display:flex;flex-wrap:wrap;justify-content:space-between;
-      align-items:center;gap:20px;
-    }
+    .footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
     footer b{color:#fff;letter-spacing:.08em}
     footer small{display:block}
     footer p{margin:8px 0 0}
@@ -253,25 +133,12 @@
     footer a{color:#b8c7d4}
     footer a:hover{color:#fff}
 
-    /* WhatsApp */
-    .whatsapp{
-      position:fixed;right:20px;bottom:20px;z-index:60;
-      background:#25d366;color:#fff;
-      padding:12px 18px;border-radius:999px;
-      text-decoration:none;font-weight:600;
-      box-shadow:0 8px 20px rgba(0,0,0,.2);
-    }
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 8px 20px rgba(0,0,0,.2)}
 
-    /* Responsive */
     @media (max-width:900px){
       .nav{position:relative}
       .nav-toggle{display:flex}
-      .site-nav{
-        display:none;
-        position:absolute;top:100%;left:0;right:0;
-        background:#fff;border-bottom:1px solid var(--border);
-        box-shadow:0 14px 30px rgba(15,42,68,.12);
-      }
+      .site-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 14px 30px rgba(15,42,68,.12)}
       header.open .site-nav{display:block}
       .site-nav ul{flex-direction:column;gap:0;padding:8px 0}
       .site-nav a{display:block;padding:14px 20px;border-top:1px solid var(--border)}
@@ -287,10 +154,6 @@
       .contact-box{padding:24px}
       .form .row{grid-template-columns:1fr}
     }
-    @media (prefers-reduced-motion:reduce){
-      html{scroll-behavior:auto}
-      *{transition:none!important}
-    }
   </style>
 </head>
 
@@ -300,7 +163,7 @@
 
 <header>
   <div class="container nav">
-    <a class="logo" href="#start">FACHKRAFT <b>CONNECT</b></a>
+    <a class="logo" href="#start">LOTSE <b>PERSONAL</b></a>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
       <span></span><span></span><span></span>
@@ -321,51 +184,33 @@
 
 <main id="main">
 
-  <!-- Hero -->
   <section id="start" class="hero">
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">Internationale Fachkräftevermittlung</p>
-
-        <h1>
-          Die richtigen Fachkräfte.<br>
-          <span>Für Ihr Unternehmen.</span>
-        </h1>
-
+        <h1>Die richtigen Fachkräfte.<br><span>Für Ihr Unternehmen.</span></h1>
         <p class="lead">
-          Fachkraft Connect verbindet deutsche Unternehmen mit qualifizierten
+          Lotse Personal verbindet deutsche Unternehmen mit qualifizierten
           Fachkräften aus Drittstaaten – persönlich, strukturiert und
           zuverlässig begleitet.
         </p>
-
         <div class="actions">
           <a class="btn" href="#kontakt">Fachkräfte anfragen</a>
           <a class="btn ghost" href="#ablauf">So funktioniert es</a>
         </div>
-
         <ul class="trust">
           <li>Internationale Rekrutierung</li>
           <li>Persönliche Betreuung</li>
           <li>Begleitung bis zur Einreise</li>
         </ul>
       </div>
-
       <div class="hero-card">
-        <img
-          src="assets/content.jpeg"
-          alt="Fachkraft Connect – Internationale Fachkräftevermittlung"
-          width="800"
-          height="600"
-        >
-        <div class="badge">
-          <b>Fachkräfte finden.</b><br>
-          Perspektiven schaffen.
-        </div>
+        <img src="assets/content.jpeg" alt="Lotse Personal – Internationale Fachkräftevermittlung" width="800" height="600">
+        <div class="badge"><b>Fachkräfte finden.</b><br>Perspektiven schaffen.</div>
       </div>
     </div>
   </section>
 
-  <!-- Schritte-Übersicht -->
   <section class="strip" aria-label="Die vier Schritte">
     <div class="container">
       <ol>
@@ -377,18 +222,13 @@
     </div>
   </section>
 
-  <!-- Leistungen -->
   <section id="leistungen" class="section">
     <div class="container">
       <div class="head">
         <p class="eyebrow">Unsere Leistungen</p>
         <h2>Mehr als reine Vermittlung.</h2>
-        <p>
-          Wir begleiten den Weg von der Personalsuche bis zum erfolgreichen
-          Start in Deutschland.
-        </p>
+        <p>Wir begleiten den Weg von der Personalsuche bis zum erfolgreichen Start in Deutschland.</p>
       </div>
-
       <ul class="cards">
         <li class="card">
           <span class="num" aria-hidden="true">01</span>
@@ -414,7 +254,6 @@
     </div>
   </section>
 
-  <!-- Branchen -->
   <section id="branchen" class="section light">
     <div class="container">
       <div class="head">
@@ -422,7 +261,6 @@
         <h2>Fachkräfte für verschiedene Branchen.</h2>
         <p>Wir unterstützen Unternehmen bei der internationalen Personalgewinnung.</p>
       </div>
-
       <ul class="industries">
         <li class="industry">
           <span class="icon" aria-hidden="true">🚛</span>
@@ -458,14 +296,12 @@
     </div>
   </section>
 
-  <!-- Ablauf -->
   <section id="ablauf" class="section">
     <div class="container">
       <div class="head">
         <p class="eyebrow">Der Ablauf</p>
         <h2>Von der Anfrage bis zum Start.</h2>
       </div>
-
       <ol class="steps">
         <li class="step">
           <span class="step-no" aria-hidden="true">1</span>
@@ -496,18 +332,13 @@
     </div>
   </section>
 
-  <!-- Warum Fachkraft Connect -->
   <section class="section dark">
     <div class="container split">
       <div>
-        <p class="eyebrow">Warum Fachkraft Connect?</p>
+        <p class="eyebrow">Warum Lotse Personal?</p>
         <h2>Persönlich. International. Lösungsorientiert.</h2>
-        <p class="lead">
-          Unser Anspruch ist eine verständliche und zuverlässige Begleitung
-          des gesamten Vermittlungsprozesses.
-        </p>
+        <p class="lead">Unser Anspruch ist eine verständliche und zuverlässige Begleitung des gesamten Vermittlungsprozesses.</p>
       </div>
-
       <ul class="benefits">
         <li>Individuelle Kandidatensuche</li>
         <li>Direkter Ansprechpartner</li>
@@ -519,72 +350,36 @@
     </div>
   </section>
 
-  <!-- Kontakt -->
   <section id="kontakt" class="section">
     <div class="container contact-grid">
       <div>
         <p class="eyebrow">Ihr Personalbedarf</p>
         <h2>Sie suchen Fachkräfte?</h2>
-        <p>
-          Schildern Sie uns kurz Ihren Bedarf.
-          Wir melden uns für ein unverbindliches Erstgespräch.
-        </p>
-
+        <p>Schildern Sie uns kurz Ihren Bedarf. Wir melden uns für ein unverbindliches Erstgespräch.</p>
         <div class="contact-links">
-          <a href="mailto:fachkraftconnect@outlook.com">
-            ✉ fachkraftconnect@outlook.com
-          </a>
-          <a href="tel:+37063423306">
-            ☎ +370 634 23306
-          </a>
+          <a href="mailto:info@lotsepersonal.de">✉ info@lotsepersonal.de</a>
+          <a href="tel:+37063423306">☎ +370 634 23306</a>
         </div>
       </div>
-
       <div class="contact-box">
         <h3>Anfrage senden</h3>
         <p>Füllen Sie das Formular aus. Wir melden uns zeitnah bei Ihnen.</p>
-
-        <p id="form-status" class="status" role="status" hidden>
-          Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns zeitnah.
-        </p>
-
-        <form
-          class="form"
-          action="https://formsubmit.co/fachkraftconnect@outlook.com"
-          method="POST"
-        >
-          <input type="hidden" name="_subject" value="Neue Anfrage über Fachkraft Connect">
-          <input type="hidden" name="_next" value="https://fach1234.github.io/fachkraft-connect/index.html?gesendet=1">
+        <p id="form-status" class="status" role="status" hidden>Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns zeitnah.</p>
+        <form class="form" action="https://formsubmit.co/info@lotsepersonal.de" method="POST">
+          <input type="hidden" name="_subject" value="Neue Anfrage über Lotse Personal">
+          <input type="hidden" name="_next" value="https://lotsepersonal.de/?gesendet=1">
           <input type="hidden" name="_template" value="table">
-
-          <!-- Spam-Schutz: für Menschen unsichtbar -->
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
           <div class="row">
-            <div>
-              <label for="name">Name *</label>
-              <input id="name" name="name" type="text" autocomplete="name" required>
-            </div>
-            <div>
-              <label for="firma">Unternehmen *</label>
-              <input id="firma" name="firma" type="text" autocomplete="organization" required>
-            </div>
+            <div><label for="name">Name *</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+            <div><label for="firma">Unternehmen *</label><input id="firma" name="firma" type="text" autocomplete="organization" required></div>
           </div>
-
           <div class="row">
-            <div>
-              <label for="email">E-Mail *</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div>
-              <label for="telefon">Telefon</label>
-              <input id="telefon" name="telefon" type="tel" autocomplete="tel">
-            </div>
+            <div><label for="email">E-Mail *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel"></div>
           </div>
-
           <div class="row">
-            <div>
-              <label for="branche">Branche</label>
+            <div><label for="branche">Branche</label>
               <select id="branche" name="branche">
                 <option value="">Bitte wählen</option>
                 <option>Logistik &amp; Fahrer</option>
@@ -595,38 +390,24 @@
                 <option>Sonstiges</option>
               </select>
             </div>
-            <div>
-              <label for="anzahl">Anzahl Fachkräfte</label>
-              <input id="anzahl" name="anzahl" type="number" min="1" inputmode="numeric">
-            </div>
+            <div><label for="anzahl">Anzahl Fachkräfte</label><input id="anzahl" name="anzahl" type="number" min="1" inputmode="numeric"></div>
           </div>
-
-          <div>
-            <label for="nachricht">Ihre Nachricht</label>
-            <textarea id="nachricht" name="nachricht" placeholder="Position, Anforderungen, Zeitrahmen …"></textarea>
-          </div>
-
-          <label class="check">
-            <input type="checkbox" name="datenschutz" value="zugestimmt" required>
-            <span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage zu. *</span>
-          </label>
-
+          <div><label for="nachricht">Ihre Nachricht</label><textarea id="nachricht" name="nachricht" placeholder="Position, Anforderungen, Zeitrahmen …"></textarea></div>
+          <label class="check"><input type="checkbox" name="datenschutz" value="zugestimmt" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage zu. *</span></label>
           <button class="btn" type="submit">Anfrage senden</button>
         </form>
       </div>
     </div>
   </section>
-
 </main>
 
 <footer>
   <div class="container footer">
     <div>
-      <b>FACHKRAFT CONNECT</b>
+      <b>LOTSE PERSONAL</b>
       <small>Internationale Fachkräftevermittlung</small>
-      <p>© 2026 Fachkraft Connect</p>
+      <p>© 2026 Lotse Personal</p>
     </div>
-
     <nav aria-label="Rechtliches">
       <ul>
         <li><a href="impressum.html">Impressum</a></li>
@@ -636,39 +417,20 @@
   </div>
 </footer>
 
-<a
-  class="whatsapp"
-  href="https://wa.me/37063423306"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Über WhatsApp schreiben"
->
-  WhatsApp
-</a>
+<a class="whatsapp" href="https://wa.me/37063423306" target="_blank" rel="noopener noreferrer" aria-label="Über WhatsApp schreiben">WhatsApp</a>
 
 <script>
-  // Mobile-Menü
   const header = document.querySelector('header');
   const toggle = document.querySelector('.nav-toggle');
   const siteLinks = document.querySelectorAll('.site-nav a');
-
   function setMenu(open) {
     header.classList.toggle('open', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
   }
-
-  toggle.addEventListener('click', () => {
-    setMenu(!header.classList.contains('open'));
-  });
-
+  toggle.addEventListener('click', () => setMenu(!header.classList.contains('open')));
   siteLinks.forEach(link => link.addEventListener('click', () => setMenu(false)));
-
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') setMenu(false);
-  });
-
-  // Hinweis nach erfolgreichem Absenden
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
   if (new URLSearchParams(location.search).get('gesendet') === '1') {
     document.getElementById('form-status').hidden = false;
     document.getElementById('kontakt').scrollIntoView();
